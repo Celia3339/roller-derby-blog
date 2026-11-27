@@ -20,5 +20,12 @@
         style=&#34;border:none;&#34;&gt;
 &lt;/iframe&gt;</description>
     </item>
+    <item>
+      <title>Sobre mí</title>
+      <link>http://localhost:1313/about/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/about/</guid>
+      <description>Quién hay detrás de Roller Derby · For The Plot</description>
+    </item>
   </channel>
 </rss>
