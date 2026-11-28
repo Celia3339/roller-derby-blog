@@ -1,7 +1,7 @@
 ---
-title: "Sobre mí"
+title: "About me"
 layout: "single"
-summary: "Quién hay detrás de Roller Derby · For The Plot"
+summary: "The person behind Roller Derby · For The Plot"
 ShowToc: false
 ShowReadingTime: false
 ShowBreadCrumbs: false
@@ -11,28 +11,28 @@ hidemeta: true
 comments: false
 ---
 
-¡Hola! Soy **Celia**, aunque en la pista me conocen como **Jarana #39**.
+Hi! I'm **Celia**, though on the track I'm known as **Jarana #39**.
 
-{{< figure src="jarana-jammer-39.jpg" alt="Jarana (#39) patinando como jammer con la estrella en el casco" caption="Jammer #39" attr="Foto: NOMBRE FOTÓGRAFA/O" attrlink="https://ENLACE-FOTOGRAFA-O" >}}
+{{< figure src="jarana-jammer-39.jpg" alt="Jarana (#39) skating as a jammer with the star on her helmet" caption="Jammer #39" attr="Photo: PHOTOGRAPHER NAME" attrlink="https://PHOTOGRAPHER-LINK" >}}
 
-## Mi historia en el derby
+## My roller derby story
 
-Antes del derby hice patinaje artístico de pequeña, pero el roller derby llegó en **2017**, con las **Lion Girls de León**. Éramos pocas, así que esos primeros años jugué también con otras ligas del norte, que fue la mejor escuela posible.
+Before derby I was an artistic skater as a kid, but roller derby came into my life in **2017** with the **Lion Girls in León**. There weren't many of us, so in those early years I also played with other leagues in the north of Spain, which was the best school I could have asked for.
 
-En **2019** me mudé a Valencia y entré en **Valencia Roller Derby**, donde juego con las **Rayo Dockers** y, desde 2021, también con **Rayo Remix**, nuestro equipo open-gender. Además de jugar, entreno y me implico en la gestión del equipo.
+In **2019** I moved to Valencia and joined **Valencia Roller Derby**, where I play with the **Rayo Dockers** and, since 2021, also with **Rayo Remix**, our open-gender team. Besides playing, I coach and help run the team.
 
-En **2024** entré en **Team Spain** y jugué la **Roller Derby World Cup**, y en 2026 el **Campeonato del Mundo de MRDA** con la selección open-gender. He sido capitana de Team Spain durante este ciclo mundialista. Soy jammer de corazón, aunque cada vez disfruto más bloqueando.
+{{< figure class="foto-derecha" src="jarana-esp-bel.jpg" alt="Jarana with Team Spain pushing through two blockers" caption="Team Spain vs Belgium" attr="Photo: PHOTOGRAPHER NAME" attrlink="https://PHOTOGRAPHER-LINK" >}}
 
-{{< figure src="jarana-esp-bel.jpg" alt="Jarana con Team Spain abriéndose paso entre dos bloqueadoras" caption="Team Spain vs Bélgica" attr="Foto: NOMBRE FOTÓGRAFA/O" attrlink="https://ENLACE-FOTOGRAFA-O" >}}
+In **2024** I joined **Team Spain** and played the **Roller Derby World Cup**, and in 2026 the **MRDA World Championship** with the open-gender national team. I've been a Team Spain captain during this World Cup cycle. I'm a jammer at heart, although I'm enjoying blocking more and more.
 
-## Cuando me quito los patines
+## When I take off my skates
 
-Trabajo como investigadora predoctoral y analista de datos en el área de **Investigación en Servicios de Salud de FISABIO**, en Valencia. Además, estoy haciendo mi **tesis doctoral** en el programa de Estadística y Optimización de la **Universitat de València**, sobre modelos bayesianos espacio-temporales de series temporales interrumpidas aplicados a la prescripción farmacéutica en la Comunitat Valenciana.
+I work as a predoctoral researcher and data analyst in the **Health Services Research** department at **FISABIO**, in Valencia. I'm also doing my **PhD** in the Statistics and Optimization programme at the **Universitat de València**, on Bayesian spatiotemporal interrupted time series models applied to pharmaceutical prescribing in the Valencian Community.
 
-Trabajo sobre todo en **R** (con mucho R-INLA), y lo que más disfruto es la visualización de datos y montar apps en Shiny.
+I work mostly in **R** (with a lot of R-INLA), and what I enjoy most is data visualization and building Shiny apps.
 
-## Por qué este blog
+## Why this blog
 
-*Roller Derby · For The Plot* es donde se juntan mis dos mundos: la estadística y el derby. Aquí publico análisis y visualizaciones con datos de WFTDA y otras cosas que me apetece contar con gráficos.
+{{< figure class="foto-izquierda" src="jarana-silueta-rdwc.jpg" alt="Silhouette of Jarana backlit in a Team Spain jersey" caption="Team Spain vs New Zealand, Roller Derby World Cup" attr="Photo: PHOTOGRAPHER NAME" attrlink="https://PHOTOGRAPHER-LINK" >}}
 
-{{< figure src="jarana-silueta-rdwc.jpg" alt="Silueta de Jarana a contraluz con la camiseta de Team Spain" caption="Team Spain vs Nueva Zelanda, Roller Derby World Cup" attr="Foto: NOMBRE FOTÓGRAFA/O" attrlink="https://ENLACE-FOTOGRAFA-O" >}}
+*Roller Derby · For The Plot* is where my two worlds meet: statistics and derby. Here I publish analyses and visualizations using WFTDA data, plus whatever else I feel like telling with charts.

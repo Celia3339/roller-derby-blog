@@ -181,3 +181,48 @@ main.main {
     max-width: 1200px !important;
     margin: 0 auto;
 }
+
+/* ── PÁGINA SOBRE MÍ: fotos pequeñas a los lados del texto ── */
+.post-content figure.foto-derecha,
+.post-content figure.foto-izquierda {
+    width: 42%;
+    margin-top: 0.3rem;
+    margin-bottom: 0.8rem;
+}
+
+.post-content figure.foto-derecha {
+    float: right;
+    margin-left: 1.5rem;
+}
+
+.post-content figure.foto-izquierda {
+    float: left;
+    margin-right: 1.5rem;
+}
+
+.post-content figure.foto-derecha img,
+.post-content figure.foto-izquierda img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.post-content h2 {
+    clear: both;
+}
+
+.post-content::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* en móvil, a ancho completo */
+@media (max-width: 600px) {
+    .post-content figure.foto-derecha,
+    .post-content figure.foto-izquierda {
+        float: none;
+        width: 100%;
+        margin: 1rem 0;
+    }
+}
